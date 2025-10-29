@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Mq/hpn3882c=",
+  "dgSpecHash": "FIuFxt2DghA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\Yeni klasör (2)\\algoritma\\algoritma.csproj",
+  "projectFilePath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\patika\\algoritma\\algoritma.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\gulte\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.33\\microsoft.netcore.app.ref.6.0.33.nupkg.sha512",
     "C:\\Users\\gulte\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.33\\microsoft.windowsdesktop.app.ref.6.0.33.nupkg.sha512",

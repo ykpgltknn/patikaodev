@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\Yeni klasör (2)\\algoritma\\algoritma.csproj",
+      "projectUniqueName": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\patika\\algoritma\\algoritma.csproj",
       "projectName": "algoritma",
-      "projectPath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\Yeni klasör (2)\\algoritma\\algoritma.csproj",
+      "projectPath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\patika\\algoritma\\algoritma.csproj",
       "packagesPath": "C:\\Users\\gulte\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\Yeni klasör (2)\\algoritma\\obj\\",
+      "outputPath": "C:\\Users\\gulte\\OneDrive\\Masaüstü\\patika\\algoritma\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\gulte\\AppData\\Roaming\\NuGet\\NuGet.Config",
